@@ -21,3 +21,12 @@
 * [实现](5.实现)
 * [分布式事务](6.分布式事务)
 * [问题集锦](7.FAQ)
+
+
+## Thanks
+
+Thank the following members for their contributions for this document.
+
+[TylerZhou](https://github.com/mrtylerzhou)
+
+[BeanHsiang](https://github.com/BeanHsiang)
