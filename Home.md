@@ -1,4 +1,4 @@
-## CAP Documentation
+# CAP Documentation
 
 ## English
 
@@ -9,8 +9,6 @@
 * [Implementation Mechanisms](5.Implementation-Mechanisms)
 * [Distributed Transactions](6.Distributed-Transactions)
 * [FAQ](7.FAQ.English)
-
----
 
 ## 中文
 
